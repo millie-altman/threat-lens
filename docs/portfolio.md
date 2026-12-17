@@ -53,7 +53,7 @@ The final local MVP run passed **506 tests** with **98.26% application coverage*
 
 ## Reproduce the demo
 
-Use the [Windows setup](../README.md#getting-started) with the bootstrap and **development** Python locks, plus `npm.cmd ci --ignore-scripts`. Use the stock AI-enabled configuration. The demo replaces the source and provider HTTP responses with fixtures and requires no credentials. Its temporary synthetic data stays separate from the regular application workspace. Stop any regular ThreatLens development server for the same checkout before starting the demo. Run both commands from `projects/threat-lens` in separate PowerShell terminals.
+Use the [Windows setup](../README.md#getting-started) with the bootstrap and **development** Python locks, plus `npm.cmd ci --ignore-scripts`. Use the stock AI-enabled configuration. The demo replaces the source and provider HTTP responses with fixtures and requires no credentials. Its temporary synthetic data stays separate from the regular application workspace. Stop any regular ThreatLens development server for the same checkout before starting the demo. Run both commands from the repository root in separate PowerShell terminals.
 
 **Terminal 1**
 

@@ -169,7 +169,7 @@ Use [the operator setup](../README.md#getting-started) for loopback startup and 
 | Persistence | `src/storage.py` | Stores and reloads intelligence snapshots |
 | Future AI integration | `src/agents/`, `src/llm.py` | Reserved for agent and model integration |
 | Automated verification | `tests/` | Functional, security and failure behavior testing |
-| CI orchestration | `../../.github/workflows/threatlens-ci.yml` | Provisions environments, executes assessments and retains evidence |
+| CI orchestration | `../.github/workflows/threatlens-ci.yml` | Provisions environments, executes assessments and retains evidence |
 | CI evidence validation | `scripts/validate_ci_evidence.py` | Independently validates expected reports and security thresholds |
 | CI validator tests | `tests/security/test_ci_evidence.py` | Unit and integration verification of evidence acceptance and rejection |
 

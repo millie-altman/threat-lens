@@ -396,9 +396,9 @@ The next implementation milestone extends these controls through automated conti
 
 ## 13. Phase 8 dependency and verification procedure
 
-Python runtime and development dependencies use separate hash-locked inventories, including the bootstrap installer. For a runtime-only environment, install the bootstrap lock and runtime lock. For verification, use a separate environment with the bootstrap and development locks. Run `python -m pip check` in both. The [workflow](../../../.github/workflows/threatlens-ci.yml) shows the hash-required, binary-only install commands and report names.
+Python runtime and development dependencies use separate hash-locked inventories, including the bootstrap installer. For a runtime-only environment, install the bootstrap lock and runtime lock. For verification, use a separate environment with the bootstrap and development locks. Run `python -m pip check` in both. The [workflow](../.github/workflows/threatlens-ci.yml) shows the hash-required, binary-only install commands and report names.
 
-The Next.js frontend uses the project-root `package-lock.json`. From `projects/threat-lens`, after activating a provisioned Python environment, run these commands in PowerShell.
+The Next.js frontend uses the project-root `package-lock.json`. From the repository root, after activating a provisioned Python environment, run these commands in PowerShell.
 
 ```powershell
 npm.cmd ci --ignore-scripts

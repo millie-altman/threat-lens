@@ -128,7 +128,7 @@ Research uses the OpenAI Responses API through the hash-locked Python SDK. RSS a
 
 ## Getting started
 
-Use Windows PowerShell, Python **3.12.10**, and Node.js **22 or later** with npm on your PATH. If multiple Python versions are installed, use the full path to the 3.12.10 interpreter for the version check and virtual environment command. Use a short local checkout path on Windows to avoid path length failures when installing the SDK. For a clone, navigate to `projects/threat-lens` under the repository root.
+Use Windows PowerShell, Python **3.12.10**, and Node.js **22 or later** with npm on your PATH. If multiple Python versions are installed, use the full path to the 3.12.10 interpreter for the version check and virtual environment command. Use a short local checkout path on Windows to avoid path length failures when installing the SDK. For a clone, work from the repository root.
 
 ```powershell
 python --version
@@ -254,7 +254,7 @@ The final MVP verification repeated the 506-test run and both coverage gates, wi
 
 ## CI/CD security
 
-The [ThreatLens CI workflow](../../.github/workflows/threatlens-ci.yml) provisions isolated runtime and development environments, verifies Python and pip, installs hash-locked dependencies, checks dependency consistency, runs five vulnerability assessments, compiles Python, executes Bandit and regression tests, and enforces separate 98% combined coverage gates.
+The [ThreatLens CI workflow](.github/workflows/threatlens-ci.yml) provisions isolated runtime and development environments, verifies Python and pip, installs hash-locked dependencies, checks dependency consistency, runs five vulnerability assessments, compiles Python, executes Bandit and regression tests, and enforces separate 98% combined coverage gates.
 
 `scripts/validate_ci_evidence.py` independently checks nine required reports: five dependency audits, Bandit JSON, JUnit results and two coverage XML files. It checks inventory completeness, reported vulnerabilities, test results, the 231-application-test baseline and coverage. Artifacts are uploaded even on failure (14-day retention). A controlled hosted test replaced the bootstrap assessment with an empty inventory; the validator rejected it and returned exit code 1.
 
@@ -339,5 +339,5 @@ NVD collects CVEs modified in the trailing 24 hours, with up to eight pages of 2
 - [Dependency management](docs/dependency-management.md)
 - [Development log](docs/development-log.md)
 - [Technical lab write-up](docs/lab-writeup.md)
-- [Repository security policy](../../SECURITY.md)
-- [Repository license](../../LICENSE)
+- [Repository security policy](SECURITY.md)
+- [Repository license](LICENSE)
