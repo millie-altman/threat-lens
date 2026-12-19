@@ -1,5 +1,7 @@
 # ThreatLens
 
+> 📖 **Write-ups on Cyber Grad Chronicles:** [Building ThreatLens](https://cybergradchronicles.com/research/building-threatlens) · [Engineering Journal](https://cybergradchronicles.com/research/threatlens-engineering-journal) · [Securing Agentic AI with ThreatLens](https://cybergradchronicles.com/research/securing-agentic-ai-with-threatlens)
+
 *Security-first cyber threat intelligence platform designed for agentic AI integration.*
 
 **Release target:** v0.1.0 local ThreatLens MVP
